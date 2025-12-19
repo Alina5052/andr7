@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.trafficrulesquiz">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="ПДД Тест"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:supportsRtl="true">
+
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TrafficRulesQuiz">
+        </activity>
+
+
+        <activity
+            android:name=".QuestionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TrafficRulesQuiz" />
+
+        <!-- Экран поздравления -->
+        <activity
+            android:name=".CongratsActivity"
+            android:exported="false" />
+
+        <!-- Экран "О программе" -->
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

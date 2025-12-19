@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Картинка сверху -->
+        <ImageView
+            android:id="@+id/iv_question"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/traffic_question"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="Дорожная ситуация" />
+
+        <!-- Вопрос -->
+        <TextView
+            android:id="@+id/tv_question_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="При повороте направо Вы должны уступить дорогу:"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:lineSpacingExtra="4dp" />
+
+        <!-- Варианты ответов -->
+        <RadioGroup
+            android:id="@+id/rg_answers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp">
+
+            <!-- Ответ 1 -->
+            <RadioButton
+                android:id="@+id/rb_answer1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Только велосипедисту"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@android:color/transparent" />
+
+            <!-- Ответ 2 -->
+            <RadioButton
+                android:id="@+id/rb_answer2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Только пешеходам"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@android:color/transparent" />
+
+            <!-- Ответ 3 -->
+            <RadioButton
+                android:id="@+id/rb_answer3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Велосипедисту и пешеходам"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@android:color/transparent" />
+
+            <!-- Ответ 4 -->
+            <RadioButton
+                android:id="@+id/rb_answer4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Никому"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@android:color/transparent" />
+
+        </RadioGroup>
+
+        <!-- Сообщение о неправильном ответе (скрыто по умолчанию) -->
+        <TextView
+            android:id="@+id/tv_wrong_answer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Неправильно!"
+            android:textColor="#FF0000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:visibility="gone"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/wrong_answer_background" />
+
+    </LinearLayout>
+</ScrollView>
